@@ -1,0 +1,242 @@
+body> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+@media  ( max-width:991px)  {
+    .imagine{
+        display: none;
+    }
+}
+@media  ( max-width:991px)  {
+    .navbar-toggler{
+        background-color: white;
+    }
+}
+
+.imagine{
+    width: 170px;
+    height: 70px;
+    position: relative; left: 15% !important;
+}
+.btn1{
+    border-radius: 25px;
+    width: 140px;
+    height: 50px;
+    font-size: small;
+    border-color: white ;
+    background-color: black;
+    color: white;
+    padding: 12px 13.5px;
+    margin-right: 4%;
+}
+.btn2{
+    border-radius: 25px;
+    width: 140px;
+    height: 50px;
+    font-size: small;
+    background-color: #ED1C24;
+    color: white;
+    border: none;
+    padding: 12px 13.5px;
+}
+.navbar{
+    background-color: black !important;
+}
+.navbar-nav >li >a{
+    color: white !important;
+}
+.navbar-nav{
+    position: relative;
+    left: 21%;
+}
+.cardholder{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    position: relative;
+    top: 80px;
+    color: white;
+    text-align: center;
+}
+@media ( max-width:1130) {
+    .imag{
+        display: flex !important;
+        flex-wrap: wrap !important;
+    }
+}
+.imag{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 22%;
+
+
+
+}
+.image{
+    width: 250px;
+    height: 120px;
+    margin: 0px 10px;
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 3px;
+    display: flex;
+    
+    
+}
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 22%;
+}
+.btn4{
+    width: 174px;
+    height: 50px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    margin: 10px 50px;
+
+}
+.franchise{
+    width: 100%;
+    height: 1200px;
+    margin-top: 100px;
+    background-color: #0F0F0F;
+}
+.franchise-text{
+    text-align: center;
+    color: white;
+}
+.red{
+    font-family: 'apercu';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    color: #ED1C24;
+    margin-bottom: 8px;
+    display: block;
+}
+.white{
+        font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 38px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+.small{
+        font-family: 'Apercu';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 10px;
+}
+.frank1{
+    margin-left: 14%;
+}
+.texty{
+    color: white;
+    text-align: center;
+}
+.red1{
+        font-family: 'apercu';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    color: #ED1C24;
+    text-align: center;
+    margin-bottom: 8px;
+    display: block;
+    margin-top: 24px;
+    text-align: center;
+}
+.white1{
+        font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 18px;
+}
+.small1{
+    font-family: 'Apercu';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 12px;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    word-wrap: break-word;
+    overflow: hidden;
+    height: 36px;
+     text-align: center;
+}
+.tuff2{
+    width: 100%;
+    height: 650px;
+    background-color:#0F0F0F;
+}
+.move{
+    position: relative;
+    left: 35%;
+    bottom: 400px;
+}
+.box{
+        height: 230px;
+    background: #FFFFFF;
+    border-radius: 4px;
+    text-align: center;
+    padding: 25px 24px;
+    margin: auto;
+    margin-bottom: 32px;
+}
+.red2{
+    font-family: 'Apercu';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 12px;
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    color: #ED1C24;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+.black{
+    font-family: 'FuturaBlack BT';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 30px;
+    text-align: center;
+    color: #000000;
+}
+
+
+
+
+
+
+   
+
+
+
+
+
+
